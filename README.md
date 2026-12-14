@@ -14,6 +14,6 @@ I am an **Electrical and Electronic Engineering** student at the **University of
 * **SCADA Operational Modeling:** Object-oriented Python and SQL system simulating power distribution operations.
 
 ### 📫 Connect With Me
-* **LinkedIn:** [www.linkedin.com/in/james-asante-26b882345]
-* **Portfolio:** [jamesasante2004-afk.github.io](https://jamesasante2004-afk.github.io)
+* **LinkedIn:www.linkedin.com/in/james-asante-26b882345
+* **Portfolio:jamesasante2004-afk.github.io](https://jamesasante2004-afk.github.io
 * **Location:** Tarkwa, Ghana
